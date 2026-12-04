@@ -1,0 +1,642 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prempeh Maths Olympiad</title>
+
+<style>
+*{
+    box-shadow:none !important;
+    box-sizing:border-box;
+}
+
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+ background-color: white;
+ color: #333;
+ width:100%;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:darkgreen;
+    padding:15px 30px;
+    width:100%;
+}
+
+.logo {
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+
+.logo img{
+    width:45px;
+    height:45px;
+}
+
+.logo h2 {
+ color:white;
+ font-size:20px;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a {
+ color:white;
+ text-decoration:none;
+}
+
+.layout-container{
+ display:flex;
+ gap:30px;
+ width:100%;
+ margin:0;
+ background:white;
+ padding:30px;
+ border-radius:0;
+}
+
+.image-side {
+    width:35%;
+}
+
+.small-crest{
+ width:100%;
+ max-width:250px;
+ height:auto;
+}
+
+.text-side{ flex:1; }
+
+.text-side h2 {
+ color:#006400;
+ margin-top:0;
+}
+
+.text-side p{
+ line-height:1.6;
+}
+
+.history-container {
+    display:flex;
+    gap:50px;
+    width:100%;
+    margin:0;
+    padding:60px 30px;
+    background-color:white;
+}
+
+.left-column,
+.right-column {
+ flex:1;
+}
+
+.right-column{
+ padding-top:65px;
+}
+
+.history-title {
+ font-size:32px;
+ color:#006400;
+ margin-bottom:30px;
+ display:inline-block;
+ border-bottom:4px solid #006400;
+ padding-bottom:10px;
+}
+
+.history-text p{
+    font-size:16px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.cta-section{
+ background-color:white;
+ padding:80px 20px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ width:100%;
+}
+
+.cta-box {
+    background-color:white;
+    padding:50px 40px;
+    text-align:center;
+    max-width:900px;
+    width:100%;
+    border-top:6px solid #006400;
+}
+
+.cta-box h2{
+ font-size:28px;
+ color:#222;
+ margin-top:0;
+ margin-bottom:15px;
+}
+
+.cta-box p {
+    font-size:16px;
+    color:#555;
+    margin-bottom:30px;
+    line-height:1.5;
+}
+
+.button-group{
+ display:flex;
+ justify-content:center;
+ gap:20px;
+ flex-wrap:wrap;
+}
+
+.btn {
+ padding:15px 35px;
+ font-size:16px;
+ font-weight:bold;
+ text-decoration:none;
+ border-radius:8px;
+ display:inline-block;
+}
+
+.btn-join{
+    background-color:#006400;
+    color:white;
+    border:2px solid #006400;
+}
+
+.btn-achievements {
+ background-color:#FFD700;
+ color:#111;
+ border:2px solid #FFD700;
+}
+
+.achievements-gallery{
+ padding:80px 5%;
+ background-color:white;
+ text-align:center;
+ width:100%;
+}
+
+.achievements-gallery h2 {
+    font-size:38px;
+    color:#006400;
+    margin-bottom:15px;
+}
+
+.subtitle{
+ color:#555;
+ margin:0 auto 50px;
+ font-size:18px;
+ line-height:1.8;
+ max-width:800px;
+}
+
+.gallery-grid {
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    width:100%;
+    margin:0 auto;
+    flex-wrap:wrap;
+}
+
+.gallery-item{
+ background:white;
+ overflow:hidden;
+ width:45%;
+ min-width:300px;
+ border:1px solid #eee;
+}
+
+.gallery-item img {
+ width:100%;
+ height:350px;
+ object-fit:cover;
+ display:block;
+}
+
+.gallery-caption{
+    padding:25px 20px;
+    background-color:white;
+    color:#222;
+    font-weight:bold;
+    font-size:20px;
+    text-align:center;
+    border-top:4px solid #FFD700;
+}
+
+.coordinator-section {
+ padding:70px 20px;
+ background:white;
+ text-align:center;
+ width:100%;
+}
+
+.coordinator-section h2{
+    font-size:36px;
+    color:#006400;
+    margin-bottom:40px;
+}
+
+.coordinator-card{
+ width:100%;
+ max-width:1000px;
+ margin:auto;
+ background:white;
+ display:flex;
+ align-items:center;
+ gap:35px;
+ padding:30px;
+ text-align:left;
+ border:1px solid #eee;
+}
+
+.coordinator-card img {
+    width:230px;
+    height:260px;
+    object-fit:cover;
+}
+
+.coordinator-info{ flex:1; }
+
+.coordinator-info h3 {
+ color:#006400;
+ font-size:25px;
+}
+
+.coordinator-info h4{
+    color:#c49a00;
+    margin-bottom:15px;
+}
+
+.coordinator-info p {
+ line-height:1.8;
+ color:#555;
+}
+
+.team-section{
+    padding:80px 20px;
+    text-align:center;
+    background:white;
+    width:100%;
+}
+
+.team-section h2 {
+ color:#006400;
+ font-size:36px;
+ margin-bottom:15px;
+}
+
+.team-subtitle{
+ color:#666;
+ margin-bottom:45px;
+}
+
+.team-grid {
+ width:100%;
+ margin:auto;
+ display:grid;
+ grid-template-columns:repeat(3, 1fr);
+ gap:25px;
+}
+
+.team-card{
+ background:white;
+ overflow:hidden;
+ border:1px solid #eee;
+}
+
+.team-card img {
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.team-card h3{
+ color:#006400;
+ margin:18px 0 5px;
+}
+
+.team-card p {
+ color:#666;
+ padding-bottom:15px;
+}
+
+#registration {
+ padding:60px 20px;
+ background-color:white;
+ text-align:center;
+ width:100%;
+}
+
+#registration form{
+    max-width:550px;
+    width:100%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    text-align:left;
+    border:1px solid #ddd;
+}
+
+#registration label {
+ display:block;
+ margin-top:15px;
+}
+
+#registration input,
+#registration select,
+#registration textarea {
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border:1px solid #ccc;
+}
+
+#registration button{
+ background-color:darkgreen;
+ color:white;
+ padding:12px 25px;
+ border:none;
+ margin-top:20px;
+ cursor:pointer;
+}
+
+.footer {
+    background-color:#176B2C;
+    color:white;
+    padding:45px 20px 20px;
+    text-align:center;
+    width:100%;
+}
+
+.footer h2{
+ color:#FFD700;
+ margin-bottom:15px;
+}
+
+.footer-links { margin:25px 0; }
+
+.footer-links a{
+ color:white;
+ text-decoration:none;
+ margin:10px;
+ display:inline-block;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255, 255, 255, 0.25);
+    padding-top:20px;
+    margin-top:25px;
+    font-size:14px;
+}
+
+@media (max-width:768px) {
+
+ .navbar{
+  flex-direction:column;
+  gap:20px;
+ }
+
+ .nav-links {
+    flex-wrap:wrap;
+    justify-content:center;
+ }
+
+ .layout-container,
+ .history-container{
+  flex-direction:column;
+ }
+
+ .image-side{ width:100%; }
+
+ .right-column{
+  padding-top:0;
+ }
+
+ .gallery-item{
+    width:100%;
+ }
+
+ .coordinator-card {
+  flex-direction:column;
+  text-align:center;
+ }
+
+ .team-grid{
+  grid-template-columns:1fr;
+ }
+
+ .button-group {
+  flex-direction:column;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+ <div class="logo">
+    <img src="crest.jpeg" alt="School Logo">
+    <h2>Prempeh Maths Olympiad</h2>
+ </div>
+
+ <div class="nav-links">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#team">Our Team</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<div class="layout-container" id="home">
+    <div class="image-side">
+        <img src="crest.jpeg" alt="Prempeh College Crest" class="small-crest">
+    </div>
+
+ <div class="text-side">
+  <h2>Prempeh College</h2>
+  <p>
+   Prempeh College is a public secondary boarding school for boys in Kumasi, the capital of the Ashanti Region of Ghana. Founded in 1949, it was established through the joint efforts of the Asanteman traditional authority, the British Colonial Government, the Methodist Church Ghana and the Presbyterian Church of Ghana. The school is named after the Asantehene, Sir Osei Tutu Agyeman Prempeh II, who donated the land on which it was built, and it was modelled on Eton College in England.
+  </p>
+ </div>
+</div>
+
+<div class="history-container" id="about">
+ <div class="left-column">
+  <h2 class="history-title">Prempeh College History</h2>
+
+  <div class="history-text">
+   <p>
+    In the early 1940s, the British Colonial Government invited the Presbyterian and Methodist Churches to help establish a school in the middle belt of Ghana. Having already built successful schools in the Southern zone, these churches were tasked with serving the northern sector.
+   </p>
+
+   <p>
+    Despite delays caused by the Second World War, Prempeh College was designed in 1948 by British modernist architects Maxwell Fry and Jane Drew. Compared to other works by Jane Drew in the Ashanti region, the Prempeh College campus incorporated unique modernist refinements.
+   </p>
+  </div>
+ </div>
+
+ <div class="right-column">
+  <div class="history-text">
+   <p>
+    This is detailed by Lain Jackson and Jessica Holland in their book, <em>The Architecture of Edwin Maxwell Fry and Jane Drew: Twentieth Century Pioneer Modernism and the Tropics.</em>
+   </p>
+
+   <p>
+    According to the Ashanti Pioneer newspaper, the opening ceremony took place on February 5, 1949. During the event, Major C. O. Butler, the Chief Commissioner of Ashanti, addressed the crowd:
+   </p>
+
+   <p style="font-style: italic; border-left: 3px solid #FFD700; padding-left: 15px; color: #444;">
+    "There is a great and growing need for training men to take up posts of responsibility, not just as clerks in offices, but in Agricultural Education, Mining, Forestry, Architecture, Engineering, and Building. The future development of Ashanti and the Gold Coast largely depends on Africans filling these technical posts."
+   </p>
+  </div>
+ </div>
+</div>
+
+<section class="cta-section">
+ <div class="cta-box">
+  <h2>Ready to Challenge Your Mind?</h2>
+  <p>
+   Join the prestigious Prempeh College Math Olympiad Club and represent Ghana on the global stage.
+  </p>
+
+  <div class="button-group">
+   <a href="#registration" class="btn btn-join">Join the Club</a>
+   <a href="#achievements" class="btn btn-achievements">View Achievements</a>
+  </div>
+ </div>
+</section>
+
+<section class="achievements-gallery" id="achievements">
+ <h2>Our Recent Achievements</h2>
+
+ <p class="subtitle">
+  The Prempeh College Math Olympiad Club has a proud history of excellence. Our students consistently compete on the global stage, including the International Mathematics Olympiad and SIMOC.
+ </p>
+
+ <div class="gallery-grid">
+  <div class="gallery-item">
+   <img src="images/joel.jpeg" alt="Joel Boateng Yamoah representing Ghana">
+   <div class="gallery-caption">
+    Joel Boateng Yamoah presenting his awards from the 2025 IMO competition to the headmaster
+   </div>
+  </div>
+
+  <div class="gallery-item">
+   <img src="images/welcome.jpeg" alt="SIMOC and IMOC Medal Winners">
+   <div class="gallery-caption">
+    Lewis Asare Afrifa had 3 awards at the 2026 SIMOC
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="coordinator-section" id="coordinator">
+ <h2>Our Coordinator</h2>
+
+ <div class="coordinator-card">
+  <img src="images/coordinator.jpeg" alt="Prempeh Maths Olympiad Coordinator">
+
+  <div class="coordinator-info">
+   <h3>Kobina Ebo Arthur</h3>
+   <h4>Club Coordinator</h4>
+
+   <p>
+    The Prempeh College Maths Olympiad Club is guided by dedicated leadership committed to developing mathematical excellence, critical thinking and problem-solving skills among students.
+   </p>
+
+   <p>
+    Through continuous training, mentorship and competitive preparation, the coordinator helps students develop the skills needed to excel in national and international mathematics competitions.
+   </p>
+  </div>
+ </div>
+</section>
+
+<section class="team-section" id="team">
+ <h2>Meet Our Team</h2>
+
+ <p class="team-subtitle">
+  Meet the brilliant minds driving mathematical excellence at Prempeh College.
+ </p>
+
+ <div class="team-grid">
+  <div class="team-card">
+   <img src="images/student1.jpeg" alt="Team Member">
+   <h3>Denzel Appau</h3>
+   <p>Team Captain</p>
+  </div>
+
+  <div class="team-card">
+   <img src="images/student2.jpeg" alt="Team Member">
+   <h3>Lewis Asare Afrifa</h3>
+   <p>Team Member</p>
+  </div>
+
+  <div class="team-card">
+   <img src="images/student3.jpeg" alt="Team Member">
+   <h3>The 2026 team and the headmaster</h3>
+   <p>Team Member</p>
+  </div>
+ </div>
+</section>
+
+<section id="registration">
+ <h2>Join the Prempeh Maths Olympiad Club</h2>
+ <p>Complete the form below to apply for membership.</p>
+
+ <form>
+  <label>Full Name</label>
+  <input type="text" placeholder="Enter your full name" required>
+
+  <label>Class</label>
+  <select required>
+   <option value="">Select your class</option>
+   <option>Form 1</option>
+   <option>Form 2</option>
+   <option>Form 3</option>
+  </select>
+
+  <label>Why do you want to join the club?</label>
+  <textarea placeholder="Write your answer here" required></textarea>
+
+  <button type="submit">Submit Application</button>
+ </form>
+</section>
+
+<footer class="footer" id="contact">
+ <h2>PREMPEH COLLEGE</h2>
+
+ <p>Prempeh College Maths Olympiad Club</p>
+
+ <div class="footer-links">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#team">Our Team</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#contact">Contact</a>
+ </div>
+
+ <div class="footer-bottom">
+  <p>
+   &copy; 2026 Prempeh College Maths Olympiad Club.
+   All Rights Reserved.
+  </p>
+ </div>
+</footer>
+
+</body>
+</html>
